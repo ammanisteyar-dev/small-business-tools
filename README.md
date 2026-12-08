@@ -19,3 +19,11 @@ Python, pandas, Streamlit, openpyxl
 
 ## Need a custom version for your business?
 I adapt these tools to your own files and formats. Contact me through my Fiverr or Upwork profile.
+
+## Screenshots
+
+![Upload and totals](screenshots/app-1.png)
+
+![Spending by category](screenshots/app-2.png)
+
+![Transactions and download](screenshots/app-3.png)
