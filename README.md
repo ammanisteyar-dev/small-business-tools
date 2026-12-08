@@ -1,5 +1,7 @@
 # Small Business Tools
 
+**Live demo:** https://small-business-tools.streamlit.app/
+
 Free tools that turn messy business files into clean reports. Files are processed in memory and never saved.
 
 ## Tools
@@ -27,3 +29,4 @@ I adapt these tools to your own files and formats. Contact me through my Fiverr 
 ![Spending by category](screenshots/app-2.png)
 
 ![Transactions and download](screenshots/app-3.png)
+
