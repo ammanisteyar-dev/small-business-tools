@@ -3,7 +3,11 @@ import io
 import pandas as pd
 import streamlit as st
 
-st.set_page_config(page_title="Small Business Tools", page_icon="??", layout="wide")
+import invoice_tab
+import whatsapp_tab
+from dates import parse_series
+
+st.set_page_config(page_title="Small Business Tools", page_icon="🧰", layout="wide")
 st.title("Small Business Tools")
 
 CATEGORIES = {
@@ -51,7 +55,7 @@ with tab1:
         amt_col = c3.selectbox("Amount column", cols, index=guess(cols, ["amount", "value"]))
 
         df = pd.DataFrame({
-            "date": pd.to_datetime(raw[date_col], errors="coerce", dayfirst=True),
+            "date": parse_series(raw[date_col]),
             "description": raw[desc_col],
             "amount": pd.to_numeric(
                 raw[amt_col].astype(str).str.replace(r"[^\d.\-]", "", regex=True),
@@ -109,7 +113,8 @@ with tab1:
         )
 
 with tab2:
-    st.info("Coming soon: turn an exported WhatsApp chat into an order sheet.")
+    whatsapp_tab.render()
 
 with tab3:
-    st.info("Coming soon: turn invoice PDFs into one Excel table.")
+    invoice_tab.render()
+

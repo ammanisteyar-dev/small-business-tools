@@ -1,0 +1,38 @@
+01/03/2024, 09:00 - Messages and calls are end-to-end encrypted. No one outside of this chat can read them.
+01/03/2024, 09:15 - Noor: Hi, I want 5 cookies and 1 brownies
+01/03/2024, 12:30 - Lina: Hello! 4 box cupcakes please
+01/03/2024, 15:14 - Omar: Great, see you then
+02/03/2024, 09:42 - Sara: 1 cheesecake, 3 chocolate cake for tomorrow
+02/03/2024, 12:46 - Khalid: Great, see you then
+02/03/2024, 12:46 - Sweet Corner: Thanks, noted!
+02/03/2024, 15:51 - Noor: Hi, I want 1 cupcakes and 2 cookies
+03/03/2024, 09:16 - Khalid: Thank you!
+03/03/2024, 12:53 - Khalid: Can I order 3 cheesecake please
+03/03/2024, 15:01 - Lina: What time do you open?
+04/03/2024, 09:20 - Noor: Is it available today?
+04/03/2024, 12:13 - Noor: Hello! 6 box chocolate cake please
+04/03/2024, 12:13 - Sweet Corner: Thanks, noted!
+04/03/2024, 15:51 - Sara: 4 cupcakes, 4 chocolate cake for tomorrow
+05/03/2024, 09:02 - Noor: 5 chocolate cake, 3 brownies for tomorrow
+05/03/2024, 12:02 - Lina: Can I order 4 chocolate cake please
+05/03/2024, 15:09 - Sara: Thank you!
+05/03/2024, 15:09 - Sweet Corner: Thanks, noted!
+06/03/2024, 09:08 - Khalid: Hi, I want 5 cheesecake and 5 brownies
+06/03/2024, 09:08 - Sweet Corner: Thanks, noted!
+06/03/2024, 12:40 - Omar: Great, see you then
+06/03/2024, 15:33 - Lina: 1 chocolate cake, 4 brownies for tomorrow
+07/03/2024, 09:40 - Omar: 6 cookies, 3 brownies for tomorrow
+07/03/2024, 12:17 - Khalid: 3 chocolate cake, 6 cheesecake for tomorrow
+07/03/2024, 15:37 - Noor: 3 cookies, 5 cupcakes for tomorrow
+07/03/2024, 15:37 - Sweet Corner: Thanks, noted!
+08/03/2024, 09:50 - Khalid: 5 chocolate cake, 2 cupcakes for tomorrow
+08/03/2024, 12:17 - Omar: Hi, I want 5 brownies and 3 chocolate cake
+08/03/2024, 15:43 - Omar: 6 cupcakes, 6 chocolate cake for tomorrow
+08/03/2024, 15:43 - Sweet Corner: Thanks, noted!
+09/03/2024, 09:36 - Khalid: Can I order 3 chocolate cake please
+09/03/2024, 09:36 - Sweet Corner: Thanks, noted!
+09/03/2024, 12:17 - Lina: Is it available today?
+09/03/2024, 15:22 - Noor: Hello! 3 box cookies please
+10/03/2024, 09:26 - Noor: Can I order 1 brownies please
+10/03/2024, 12:56 - Noor: Great, see you then
+10/03/2024, 15:59 - Omar: 2 brownies, 1 cookies for tomorrow
